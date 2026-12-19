@@ -1,0 +1,248 @@
+{
+  "_note": "Resmi alan adları listesi. Üretimde kurumların doğruladığı bir kayıttan (ör. operatör/BTK beyaz listesi) beslenmelidir.",
+  "brands": [
+    {
+      "name": "e-Devlet",
+      "keywords": [
+        "edevlet",
+        "turkiye-gov",
+        "turkiyegov",
+        "e-devlet"
+      ],
+      "domains": [
+        "turkiye.gov.tr"
+      ]
+    },
+    {
+      "name": "Gelir İdaresi (GİB)",
+      "keywords": [
+        "vergi",
+        "gibgov"
+      ],
+      "domains": [
+        "gib.gov.tr",
+        "ivd.gib.gov.tr"
+      ]
+    },
+    {
+      "name": "SGK",
+      "keywords": [
+        "sgk"
+      ],
+      "domains": [
+        "sgk.gov.tr"
+      ]
+    },
+    {
+      "name": "PTT",
+      "keywords": [
+        "ptt"
+      ],
+      "domains": [
+        "ptt.gov.tr",
+        "pttavm.com"
+      ]
+    },
+    {
+      "name": "HGS",
+      "keywords": [
+        "hgs"
+      ],
+      "domains": [
+        "ptt.gov.tr"
+      ]
+    },
+    {
+      "name": "İSPARK",
+      "keywords": [
+        "ispark"
+      ],
+      "domains": [
+        "ispark.istanbul"
+      ]
+    },
+    {
+      "name": "Turkcell",
+      "keywords": [
+        "turkcell"
+      ],
+      "domains": [
+        "turkcell.com.tr",
+        "paycell.com.tr",
+        "bip.com",
+        "lifebox.com.tr",
+        "fizy.com"
+      ]
+    },
+    {
+      "name": "Garanti BBVA",
+      "keywords": [
+        "garantibbva"
+      ],
+      "domains": [
+        "garantibbva.com.tr"
+      ]
+    },
+    {
+      "name": "Ziraat Bankası",
+      "keywords": [
+        "ziraat"
+      ],
+      "domains": [
+        "ziraatbank.com.tr"
+      ]
+    },
+    {
+      "name": "İş Bankası",
+      "keywords": [
+        "isbank",
+        "isbankasi"
+      ],
+      "domains": [
+        "isbank.com.tr"
+      ]
+    },
+    {
+      "name": "Akbank",
+      "keywords": [
+        "akbank"
+      ],
+      "domains": [
+        "akbank.com"
+      ]
+    },
+    {
+      "name": "Yapı Kredi",
+      "keywords": [
+        "yapikredi",
+        "worldcard"
+      ],
+      "domains": [
+        "yapikredi.com.tr"
+      ]
+    },
+    {
+      "name": "VakıfBank",
+      "keywords": [
+        "vakifbank"
+      ],
+      "domains": [
+        "vakifbank.com.tr"
+      ]
+    },
+    {
+      "name": "Halkbank",
+      "keywords": [
+        "halkbank"
+      ],
+      "domains": [
+        "halkbank.com.tr"
+      ]
+    },
+    {
+      "name": "Yurtiçi Kargo",
+      "keywords": [
+        "yurtici"
+      ],
+      "domains": [
+        "yurticikargo.com"
+      ]
+    },
+    {
+      "name": "Aras Kargo",
+      "keywords": [
+        "araskargo"
+      ],
+      "domains": [
+        "araskargo.com.tr"
+      ]
+    },
+    {
+      "name": "MNG Kargo",
+      "keywords": [
+        "mngkargo"
+      ],
+      "domains": [
+        "mngkargo.com.tr"
+      ]
+    },
+    {
+      "name": "Trendyol",
+      "keywords": [
+        "trendyol"
+      ],
+      "domains": [
+        "trendyol.com"
+      ]
+    },
+    {
+      "name": "Hepsiburada",
+      "keywords": [
+        "hepsiburada"
+      ],
+      "domains": [
+        "hepsiburada.com"
+      ]
+    }
+  ],
+  "shorteners": [
+    "bit.ly",
+    "tinyurl.com",
+    "t.ly",
+    "cutt.ly",
+    "is.gd",
+    "shorturl.at",
+    "rebrand.ly",
+    "s.id",
+    "tiny.cc",
+    "ow.ly",
+    "t.co",
+    "goo.gl",
+    "rb.gy",
+    "v.gd",
+    "kisa.link",
+    "u.to"
+  ],
+  "suspicious_tlds": [
+    "xyz",
+    "top",
+    "icu",
+    "click",
+    "shop",
+    "online",
+    "site",
+    "live",
+    "buzz",
+    "rest",
+    "cfd",
+    "sbs",
+    "monster",
+    "link",
+    "tk",
+    "ml",
+    "ga",
+    "cf",
+    "gq",
+    "pw",
+    "vip",
+    "bet",
+    "win",
+    "club",
+    "info"
+  ],
+  "multi_part_suffixes": [
+    "com.tr",
+    "gov.tr",
+    "org.tr",
+    "net.tr",
+    "edu.tr",
+    "bel.tr",
+    "k12.tr",
+    "av.tr",
+    "gen.tr",
+    "web.tr",
+    "co.uk",
+    "com.br",
+    "com.au"
+  ]
+}

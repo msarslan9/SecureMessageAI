@@ -1,0 +1,13 @@
+{
+  "_note": "Kurumların çağrı merkezi numaraları (örnek kayıt). Yayına almadan önce her numara kurumun resmi sitesinden doğrulanmalı; üretimde operatör/kurum entegrasyonundan beslenmelidir.",
+  "numbers": [
+    {"number": "4440532", "name": "Turkcell Müşteri Hizmetleri", "type": "operator"},
+    {"number": "532", "name": "Turkcell Müşteri Hizmetleri (kısa numara)", "type": "operator"},
+    {"number": "4440333", "name": "Garanti BBVA", "type": "bank"},
+    {"number": "4442525", "name": "Akbank", "type": "bank"},
+    {"number": "4440444", "name": "Yapı Kredi", "type": "bank"},
+    {"number": "+908502200000", "name": "Ziraat Bankası", "type": "bank"},
+    {"number": "+908507240724", "name": "İş Bankası", "type": "bank"},
+    {"number": "4441788", "name": "PTT", "type": "government"}
+  ]
+}

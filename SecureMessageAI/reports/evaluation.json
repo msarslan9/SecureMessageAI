@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-19 15:49",
+  "threshold": 35,
+  "grouped_cv": {
+    "precision": 0.826,
+    "recall": 0.955,
+    "f1": 0.886,
+    "false_positive_rate": 0.342,
+    "n": 1200,
+    "roc_auc": 0.891,
+    "note": "ML model alone, 5-fold cross-validation with whole templates held out."
+  },
+  "challenge_set": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "n": 46,
+    "latency_ms_p50": 2.2,
+    "latency_ms_p95": 3.24,
+    "errors": [],
+    "note": "Full engine on hand-written messages unseen in training."
+  },
+  "edge_tier": {
+    "legit_messages": 444,
+    "cleared_on_device": 94,
+    "ratio": 0.212,
+    "note": "Synthetic legit set is rich in bank/cargo/OTP notices; real personal chat traffic is expected to clear at a higher rate."
+  }
+}

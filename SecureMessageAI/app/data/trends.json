@@ -1,0 +1,17 @@
+{
+  "_note": "Uygulama açılışında gösterilen kısa farkındalık kartları (10 sn'lik video senaryosu olarak da kullanılabilir). Kaynaklar README'de.",
+  "cards": [
+    {"id": "t1", "title": "Linksiz SMS dönemi", "category": "linkless_callback",
+     "summary": "Yurt dışından gelen linkli SMS'ler artık engelleniyor; dolandırıcılar 'hemen bu numarayı arayın' mesajlarına yöneliyor.",
+     "tip": "Mesajdaki numarayı değil, kurumun resmi sitesindeki numarayı arayın."},
+    {"id": "t2", "title": "Sahte dava / icra mesajları", "category": "legal_threat",
+     "summary": "'Dosyanız kapanıyor, haciz başlatılacak' diye korkutan SMS şikâyetleri son yıllarda katlanarak arttı.",
+     "tip": "Dava ve icra bilgisi e-Devlet ve UYAP'ta görünür; SMS'teki numarayı aramayın."},
+    {"id": "t3", "title": "HGS / İSPARK ceza tuzağı", "category": "gov_impersonation",
+     "summary": "'Geçiş ücretiniz ödenmedi' mesajları sahte ödeme sayfalarına yönlendiriyor.",
+     "tip": "HGS bakiyenizi yalnızca resmi uygulama veya PTT kanallarından kontrol edin."},
+    {"id": "t4", "title": "'Yeni numaram' tuzağı", "category": "family_impersonation",
+     "summary": "WhatsApp'ta yakınınız gibi yazıp acil para isteyen mesajlar.",
+     "tip": "Ailenizle bir güvenlik kelimesi belirleyin ve eski numaradan arayarak doğrulayın."}
+  ]
+}
